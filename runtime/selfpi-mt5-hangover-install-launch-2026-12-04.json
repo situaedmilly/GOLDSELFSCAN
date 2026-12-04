@@ -1,0 +1,63 @@
+{
+  "schema": "GOLDSELFSCAN.SELFPI_MT5_HANGOVER_INSTALL_AND_LAUNCH_WITNESS.v1",
+  "evidence_date": "2026-12-04",
+  "evidence_class": "INSTALLATION_AND_APPLICATION_LAUNCH",
+  "canonical_host": {
+    "designation": "SELFPI / OURSELFPIMAC",
+    "hardware": "Raspberry Pi 5",
+    "os": "Debian GNU/Linux 13 Trixie",
+    "architecture": "aarch64",
+    "kernel": "6.18.65+rpt-rpi-v8",
+    "page_size_bytes": 4096,
+    "root_storage": "microSD"
+  },
+  "execution_stack": {
+    "hangover": "11.16 (Debian 13 ARM64 packages installed)",
+    "wine_runtime": "Hangover system Wine",
+    "translation": "FEX via libarm64ecfex.dll; WOWBox64 configured",
+    "prefix": "/home/selfadmin/.local/share/ourself-mt5/hangover-prefix",
+    "prefix_isolated": true
+  },
+  "installer": {
+    "publisher": "MetaQuotes Ltd.",
+    "source": "official MetaQuotes MT5 web installer previously SHA-256 verified before Dropbox transfer",
+    "eula": "accepted by founder in conversation; Next action executed",
+    "installation": "completed; terminal64.exe and MetaEditor64.exe present",
+    "install_path": "C:\\Program Files\\MetaTrader 5",
+    "installer_sha256": "a879492dd9d7b168d0538edd1c0dc5604ca43dc0951825b3501818e8b18f4c93"
+  },
+  "application_witness": {
+    "terminal_binary": "terminal64.exe",
+    "terminal_sha256": "2e641bedb82667194189c2c1cd553da1c2155a4e88e93180615dcd0cb9c3cf50",
+    "metaeditor_binary": "MetaEditor64.exe",
+    "metaeditor_sha256": "aaed48c3fb3c4a5d3785a89e767ed43f4d39bf04c0673f4ef67931ff6812e74a",
+    "terminal_build": 6369,
+    "observed_window": "MetaTrader 5 - Netting - EURUSD,H1",
+    "terminal_process_witnessed": true,
+    "metaeditor_process_witnessed": true,
+    "initial_mql5_recompilation": "started; background process observed",
+    "terminal_log_environment": "Wine 11.16; Linux 6.18.65+rpt-rpi-v8; 4K page kernel",
+    "terminal_mcp_bind": "127.0.0.1:22346"
+  },
+  "trading_boundary": {
+    "broker_credentials_entered": false,
+    "broker_login_attempted": false,
+    "live_or_demo_order_submitted": false,
+    "trade_execution": "NOT PERFORMED",
+    "account_authority_or_OSOS_admission": "NOT ASSERTED"
+  },
+  "verification": {
+    "executable_files_present": true,
+    "sha256_recorded": true,
+    "terminal_log_read": true,
+    "main_terminal_window_observed": true,
+    "page_size_verified_after_reboot": true
+  },
+  "rollback_and_preservation": {
+    "prior_user_space_Box64_Wine_staging_preserved": true,
+    "separate_Hangover_prefix": true,
+    "boot_rollback_backup": "/boot/firmware/config.txt.pre-ourself-mt5-4k",
+    "boot_config_selected_kernel": "kernel=kernel8.img"
+  },
+  "claim_boundary": "MT5 installed and application launched on canonical SELFPI. This proves local terminal startup only; broker authentication, market-data session, strategy validation, persistence/restart acceptance, OSOS admission, and any trade execution remain unverified."
+}
