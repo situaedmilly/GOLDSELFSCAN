@@ -32,9 +32,20 @@
       "asset": "wine-11.18-amd64-wow64.tar.xz",
       "sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
       "publisher_checksum": "Matched sha256sums.txt attached to the 11.18 GitHub release"
+    },
+    {
+      "artifact": "Kron4ek Wine-Builds x86_64 WoW64 runtime",
+      "version": "11.18",
+      "release_url": "https://github.com/Kron4ek/Wine-Builds/releases/tag/11.18",
+      "asset": "wine-11.18-amd64-wow64.tar.xz",
+      "sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
+      "sha256_verified_against_release_checksum_file": true,
+      "dropbox_transmission": "uploaded and re-downloaded to SELFPI; hash identical",
+      "selfpi_user_space_extraction": "/home/selfadmin/.local/opt/wine-11.18-amd64-wow64",
+      "extracted_size_mib": 807
     }
   ],
-  "wine_asset_state": "Downloaded to RAWMAC staging; publisher SHA-256 verified; Dropbox upload currently underway; not yet installed or transmitted to SELFPI",
+  "wine_asset_state": "Dropbox upload and Pi download verified; archive extracted in user space; Box64 not installed and Wine execution not tested",
   "box64_state": "Official Debian package downloaded and Dropbox-transmitted to Pi; not installed",
   "mt5_state": "Installer Dropbox-transmitted to Pi; not installed/launched",
   "authority_gate": "SELFPI sudo requires interactive authentication; no privileged host changes made",
