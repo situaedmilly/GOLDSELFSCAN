@@ -53,5 +53,30 @@
     "required_execution_storage_free_gib_minimum": 100,
     "active_vm_disk_location": "UTM local bundle; sparse virtual capacity only; guest remains stopped"
   },
-  "claim_boundary": "UTM replacement object and Dropbox evidence receipt are verified. Windows media transfer, installation, guest boot, MT5 runtime, and any trading are not complete. No order execution occurred."
+  "claim_boundary": "UTM replacement object and Dropbox evidence receipt are verified. Windows media transfer, installation, guest boot, MT5 runtime, and any trading are not complete. No order execution occurred.",
+  "canonical_execution_reality": {
+    "role": "SELFPI_IS_CANONICAL_MT5_HOST; RAWMAC_UTM_IS_NOT_SUBSTITUTE",
+    "host": "OURSELFPIMAC / SELFPI",
+    "hostname": "ourselfpimac.local",
+    "ipv4": "10.0.0.108",
+    "hardware": "Raspberry Pi 5",
+    "os": "Debian GNU/Linux 13 Trixie",
+    "architecture": "aarch64",
+    "root_device": "/dev/mmcblk0p2 microSD",
+    "free_gib_observed": 93,
+    "live_ssh_readback": "Authenticated via pinned selfpi-r3-api profile; read-only",
+    "metapiself": "Active systemd service; localhost 127.0.0.1:49400; health DEGRADED",
+    "mt5_state": "NOT_WITNESSED; no terminal64.exe, Wine, Box64, QEMU, MT5 process or service in bounded live inspection",
+    "original_guest": "UNRECOVERED; UUID not reused",
+    "mac_utm_replacement": "Secondary/unprovisioned, stopped; Windows not installed"
+  },
+  "selfpi_dropbox_transmission": {
+    "verified": true,
+    "vendor_mt5_installer_sha256": "a879492dd9d7b168d0538edd1c0dc5604ca43dc0951825b3501818e8b18f4c93",
+    "vendor_linux_script_sha256": "f9418ed388beba4aa9e28cc552da5e1627a6812734887c89f284d0b76c101698",
+    "debian_box64_arm64_sha256": "1ab649e3642e8bb1e3041b3fd29627f303ffc9375d71bfd5c05444c103ece1f1",
+    "path_receipt": "Dropbox OURSELF root; three artifacts downloaded back to SELFPI using single-use Dropbox links; hashes match",
+    "script_review": "MetaQuotes script inspected, not executed: apt upgrade, removes WineHQ source files, adds i386 architecture and installs WineHQ staging; not a Box64/ARM64-safe turnkey path",
+    "privileged_mutation": "None; sudo requires interactive authentication"
+  }
 }
