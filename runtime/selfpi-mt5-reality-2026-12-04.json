@@ -68,5 +68,22 @@
     "extracted_size_mib": 807,
     "execution_status": "not tested; Box64 not installed"
   },
-  "current_blocker": "SELFPI sudo requires interactive authentication; no root changes made"
+  "current_blocker": "SELFPI sudo requires interactive authentication; no root changes made",
+  "provisioning_manifest_revision": 7,
+  "provisioning_manifest_sha256": "fecc1a71d9dc2c976452125ee8d5cbba49f785d0d49162818d048485ab6ded92",
+  "box64_package_preflight": {
+    "transaction": "simulated only",
+    "new_packages": 5,
+    "upgrades": 0,
+    "removals": 0,
+    "packages": [
+      "gcc-14-cross-base",
+      "libgcc-s1-amd64-cross",
+      "libc6-amd64-cross",
+      "libstdc++6-amd64-cross",
+      "box64"
+    ],
+    "sudo_authentication_required": true,
+    "installed": false
+  }
 }
