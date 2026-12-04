@@ -57,5 +57,16 @@
     "install isolated Wine prefix and MT5",
     "validate MT5 terminal start, broker server, restart persistence, no-order baseline"
   ],
-  "claim_boundary": "Host and artifact transfer are witnessed. MT5 installation/runtime, broker connectivity, OSOS admission and trade execution are not witnessed; no order was placed."
+  "claim_boundary": "Host and artifact transfer are witnessed. MT5 installation/runtime, broker connectivity, OSOS admission and trade execution are not witnessed; no order was placed.",
+  "wine_runtime": {
+    "release": "Kron4ek Wine-Builds 11.18 amd64 WoW64",
+    "asset_sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
+    "release_checksum_verified": true,
+    "Dropbox_transmission": "verified SHA-256 on SELFPI",
+    "archive_path": "/home/selfadmin/OURSELF/mt5-bootstrap/dropbox-received/wine-11.18-amd64-wow64.tar.xz",
+    "extracted_path": "/home/selfadmin/.local/opt/wine-11.18-amd64-wow64",
+    "extracted_size_mib": 807,
+    "execution_status": "not tested; Box64 not installed"
+  },
+  "current_blocker": "SELFPI sudo requires interactive authentication; no root changes made"
 }
