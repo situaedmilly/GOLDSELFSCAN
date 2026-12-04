@@ -45,9 +45,24 @@
       "extracted_size_mib": 807
     }
   ],
-  "wine_asset_state": "Dropbox upload and Pi download verified; archive extracted in user space; Box64 not installed and Wine execution not tested",
+  "wine_asset_state": "Verified in Dropbox, downloaded to SELFPI via Dropbox temporary link, SHA-256 matched, extracted to /home/selfadmin/.local/opt/wine-11.18-amd64-wow64 (807 MiB); Wine execution pending Box64",
   "box64_state": "Official Debian package downloaded and Dropbox-transmitted to Pi; not installed",
   "mt5_state": "Installer Dropbox-transmitted to Pi; not installed/launched",
   "authority_gate": "SELFPI sudo requires interactive authentication; no privileged host changes made",
-  "safety_boundary": "No broker login, live order, or trading operation occurred"
+  "safety_boundary": "No broker login, live order, or trading operation occurred",
+  "box64_preflight": {
+    "transaction": "apt-get -s --no-install-recommends",
+    "new_packages": 5,
+    "upgrades": 0,
+    "removals": 0,
+    "package_names": [
+      "gcc-14-cross-base",
+      "libgcc-s1-amd64-cross",
+      "libc6-amd64-cross",
+      "libstdc++6-amd64-cross",
+      "box64"
+    ],
+    "status": "SIMULATED_NOT_INSTALLED",
+    "reason": "sudo requires interactive authentication"
+  }
 }
