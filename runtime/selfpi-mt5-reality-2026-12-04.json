@@ -1,0 +1,103 @@
+{
+  "schema": "GOLDSELFSCAN.SELFPI_MT5_RUNTIME_WITNESS.v1",
+  "observed_at": "2026-12-04T20:00:00Z",
+  "authority_plane": "OSOS_EXTERNAL; no OSOS admission asserted",
+  "canonical_execution_host": {
+    "name": "SELFPI / OURSELFPIMAC",
+    "hostname": "ourselfpimac.local",
+    "ipv4": "10.0.0.108",
+    "board": "Raspberry Pi 5",
+    "os": "Debian 13 Trixie",
+    "arch": "aarch64",
+    "kernel": "6.18.65+rpt-rpi-2712",
+    "root": "microSD /dev/mmcblk0p2",
+    "free_gib": 93
+  },
+  "access": {
+    "ssh": "success",
+    "identity_profile": "selfpi-r3-api",
+    "account": "selfadmin",
+    "inspection": "read-only"
+  },
+  "metapiself": {
+    "systemd": "active",
+    "api": "127.0.0.1:49400",
+    "health": "DEGRADED",
+    "degraded_causes": [
+      "OSOS external authority unbound",
+      "substrate evidence incomplete"
+    ],
+    "model": "NONCANONICAL_FALLBACK_OBSERVED",
+    "executor_configured": true,
+    "canonical_osos_admission": false
+  },
+  "mt5": {
+    "terminal_binary_found": false,
+    "installer_found_in_original_home": false,
+    "wine_present": false,
+    "box64_present": false,
+    "qemu_present": false,
+    "process_present": false,
+    "service_present": false,
+    "status": "NOT_INSTALLED_OR_NOT_WITNESSED"
+  },
+  "dropbox_transmitter": {
+    "installer_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-METAQUOTES-SETUP.exe",
+    "installer_sha256": "a879492dd9d7b168d0538edd1c0dc5604ca43dc0951825b3501818e8b18f4c93",
+    "official_script_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-METAQUOTES-LINUX-INSTALLER.sh",
+    "script_sha256": "f9418ed388beba4aa9e28cc552da5e1627a6812734887c89f284d0b76c101698",
+    "box64_deb_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-BOX64-DEBIAN-TRIXIE-ARM64-0.3.4.deb",
+    "box64_deb_sha256": "1ab649e3642e8bb1e3041b3fd29627f303ffc9375d71bfd5c05444c103ece1f1",
+    "roundtrip_to_pi": "verified hash-identical"
+  },
+  "installer_script_disposition": "Official script staged and reviewed, not run; unsafe for this architecture as-is because it mutates apt sources and installs WineHQ staging without Box64 setup.",
+  "next_gates": [
+    "interactive sudo authentication for root package installation",
+    "choose and pin x86_64 WoW64 Wine build compatible with Box64 on Pi5 Debian 13",
+    "install isolated Wine prefix and MT5",
+    "validate MT5 terminal start, broker server, restart persistence, no-order baseline"
+  ],
+  "claim_boundary": "Host and artifact transfer are witnessed. MT5 installation/runtime, broker connectivity, OSOS admission and trade execution are not witnessed; no order was placed.",
+  "wine_runtime": {
+    "release": "Kron4ek Wine-Builds 11.18 amd64 WoW64",
+    "asset_sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
+    "release_checksum_verified": true,
+    "Dropbox_transmission": "verified SHA-256 on SELFPI",
+    "archive_path": "/home/selfadmin/OURSELF/mt5-bootstrap/dropbox-received/wine-11.18-amd64-wow64.tar.xz",
+    "extracted_path": "/home/selfadmin/.local/opt/wine-11.18-amd64-wow64",
+    "extracted_size_mib": 807,
+    "execution_status": "not tested; Box64 not installed"
+  },
+  "current_blocker": "SELFPI sudo requires interactive authentication; no root changes made",
+  "provisioning_manifest_revision": 8,
+  "provisioning_manifest_sha256": "d964b5baaa71fe345c4d8b50b9f66b776646e05dd16d3c4b034fe28acc4958fb",
+  "box64_package_preflight": {
+    "transaction": "simulated only",
+    "new_packages": 5,
+    "upgrades": 0,
+    "removals": 0,
+    "packages": [
+      "gcc-14-cross-base",
+      "libgcc-s1-amd64-cross",
+      "libc6-amd64-cross",
+      "libstdc++6-amd64-cross",
+      "box64"
+    ],
+    "sudo_authentication_required": true,
+    "installed": false
+  },
+  "kernel_compatibility": {
+    "current_page_size": 16384,
+    "wine_failure": "wineboot init segfault after map_image_into_view protection errors",
+    "kernel8_image": "/boot/firmware/kernel8.img",
+    "kernel8_sha256": "893b8a6de21c16d7e1031df0083a62b35804f5b9e7a0c44d60a5a8898fb1fecd",
+    "matching_modules": "/lib/modules/6.18.65+rpt-rpi-v8 exists",
+    "original_config_backup_sha256": "90a446821551a9df109ec1a77a79f6518fe974517d982d371c5e9efd6bbc98c3",
+    "dropbox_backup": "SELFPI-MT5-CONFIG-TXT-PRE-4K-20261204.txt",
+    "preflight": "PASS",
+    "switch_applied": false,
+    "rebooted": false,
+    "root_required": true
+  },
+  "wine_execution_status": "Box64 user-space runs; Wine --version works; wineboot segfaults under 16K page kernel; dedicated prefix only 36 KiB partial"
+}

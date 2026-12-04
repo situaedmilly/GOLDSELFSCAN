@@ -1,0 +1,81 @@
+{
+  "schema": "GOLDSELFSCAN.SELFPI_MT5_BOOTSTRAP_ARTIFACT_LEDGER.v1",
+  "recorded_at": "2026-12-04",
+  "canonical_host": "SELFPI / OURSELFPIMAC",
+  "source_and_verification": [
+    {
+      "artifact": "MetaQuotes official MT5 Linux helper script",
+      "url": "https://download.terminal.free/cdn/web/metaquotes.software.corp/mt5/mt5linux.sh",
+      "sha256": "f9418ed388beba4aa9e28cc552da5e1627a6812734887c89f284d0b76c101698",
+      "review": "Downloaded and inspected; not executed. Script makes broad apt/source mutations and is not Box64-aware."
+    },
+    {
+      "artifact": "MetaQuotes official MT5 Windows installer",
+      "url": "https://download.mql5.com/cdn/web/metaquotes.software.corp/mt5/mt5setup.exe",
+      "sha256": "a879492dd9d7b168d0538edd1c0dc5604ca43dc0951825b3501818e8b18f4c93",
+      "format": "PE32+ x86-64; exact match to previous SELFPI installer receipt"
+    },
+    {
+      "artifact": "Debian Trixie Box64 arm64 package",
+      "version": "0.3.4+dfsg-1",
+      "sha256": "1ab649e3642e8bb1e3041b3fd29627f303ffc9375d71bfd5c05444c103ece1f1",
+      "dependencies": [
+        "libgcc-s1-amd64-cross",
+        "libstdc++6-amd64-cross",
+        "libc6 >=2.39"
+      ]
+    },
+    {
+      "artifact": "Kron4ek Wine-Builds amd64 WoW64",
+      "version": "11.18",
+      "release": "https://github.com/Kron4ek/Wine-Builds/releases/tag/11.18",
+      "asset": "wine-11.18-amd64-wow64.tar.xz",
+      "sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
+      "publisher_checksum": "Matched sha256sums.txt attached to the 11.18 GitHub release"
+    },
+    {
+      "artifact": "Kron4ek Wine-Builds x86_64 WoW64 runtime",
+      "version": "11.18",
+      "release_url": "https://github.com/Kron4ek/Wine-Builds/releases/tag/11.18",
+      "asset": "wine-11.18-amd64-wow64.tar.xz",
+      "sha256": "f899879b8c37e0b20adca19d147cf77436f3f1a37bf16d08d27fa7137a52b9ba",
+      "sha256_verified_against_release_checksum_file": true,
+      "dropbox_transmission": "uploaded and re-downloaded to SELFPI; hash identical",
+      "selfpi_user_space_extraction": "/home/selfadmin/.local/opt/wine-11.18-amd64-wow64",
+      "extracted_size_mib": 807
+    }
+  ],
+  "wine_asset_state": "Verified in Dropbox, downloaded to SELFPI via Dropbox temporary link, SHA-256 matched, extracted to /home/selfadmin/.local/opt/wine-11.18-amd64-wow64 (807 MiB); Wine execution pending Box64",
+  "box64_state": "Official Debian package downloaded and Dropbox-transmitted to Pi; not installed",
+  "mt5_state": "Installer Dropbox-transmitted to Pi; not installed/launched",
+  "authority_gate": "SELFPI sudo requires interactive authentication; no privileged host changes made",
+  "safety_boundary": "No broker login, live order, or trading operation occurred",
+  "box64_preflight": {
+    "transaction": "apt-get -s --no-install-recommends",
+    "new_packages": 5,
+    "upgrades": 0,
+    "removals": 0,
+    "package_names": [
+      "gcc-14-cross-base",
+      "libgcc-s1-amd64-cross",
+      "libc6-amd64-cross",
+      "libstdc++6-amd64-cross",
+      "box64"
+    ],
+    "status": "SIMULATED_NOT_INSTALLED",
+    "reason": "sudo requires interactive authentication"
+  },
+  "kernel_compatibility": {
+    "current_page_size": 16384,
+    "official_pi5_4k_kernel": "kernel8.img",
+    "matching_module_tree_present": true,
+    "config_backup_sha256": "90a446821551a9df109ec1a77a79f6518fe974517d982d371c5e9efd6bbc98c3",
+    "Dropbox_backup_transmitted": true,
+    "preflight_script_hash": "1451154f6996ec4c57886090d085fb894fb80a4d57329537895ad77af1155bca",
+    "preflight": "PASS_READ_ONLY",
+    "change_state": "NOT_APPLIED",
+    "reboot_state": "NOT_REBOOTED",
+    "sudo_interactive_required": true
+  },
+  "wine_execution_result": "box64 wine --version succeeds (Wine 11.18); wineboot --init creates isolated prefix then fails with map_image_into_view errors and segmentation fault under 16K pages"
+}

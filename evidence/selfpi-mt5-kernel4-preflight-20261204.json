@@ -1,0 +1,39 @@
+{
+  "schema": "GOLDSELFSCAN.SELFPI_MT5_KERNEL_COMPATIBILITY_WITNESS.v1",
+  "observed_at": "2026-12-04T20:35:00Z",
+  "host": "SELFPI / OURSELFPIMAC",
+  "current_page_size_bytes": 16384,
+  "live_wine_test": {
+    "box64_version": "0.3.4+dfsg-1",
+    "box64_execution": "user-space extraction; Box64 executable starts",
+    "wine_version": "11.18",
+    "wine_version_command": "success",
+    "wineboot_init": "created isolated prefix then failed section map protection and segfault",
+    "noexec_mount": false,
+    "filesystem": "ext4 rw,noatime"
+  },
+  "kernel_candidates": {
+    "current": "/boot/firmware/kernel_2712.img",
+    "current_sha256": "cd596f5efe2841a135cd1b80beed88defee5345abe000873b7a0cc7cac9cd75f",
+    "target_4k": "/boot/firmware/kernel8.img",
+    "target_sha256": "893b8a6de21c16d7e1031df0083a62b35804f5b9e7a0c44d60a5a8898fb1fecd",
+    "matching_module_tree": "/lib/modules/6.18.65+rpt-rpi-v8",
+    "matching_module_tree_present": true
+  },
+  "backup": {
+    "source": "/boot/firmware/config.txt",
+    "user_backup": "/home/selfadmin/OURSELF/mt5-bootstrap/config.txt.pre-4k-wine",
+    "sha256": "90a446821551a9df109ec1a77a79f6518fe974517d982d371c5e9efd6bbc98c3",
+    "dropbox_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-CONFIG-TXT-PRE-4K-20261204.txt",
+    "backup_uploaded": true
+  },
+  "switch": {
+    "script_dropbox_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-KERNEL4-SWITCH.sh",
+    "script_sha256": "1451154f6996ec4c57886090d085fb894fb80a4d57329537895ad77af1155bca",
+    "read_only_preflight": "PASS",
+    "boot_config_changed": false,
+    "rebooted": false,
+    "interactive_sudo_required": true
+  },
+  "claim_boundary": "The 4K kernel compatibility path is verified and backed up but not applied. No reboot, root mutation, MT5 installation, broker login, or order execution."
+}
