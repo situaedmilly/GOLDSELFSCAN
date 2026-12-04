@@ -1,0 +1,61 @@
+{
+  "schema": "GOLDSELFSCAN.SELFPI_MT5_RUNTIME_WITNESS.v1",
+  "observed_at": "2026-12-04T20:00:00Z",
+  "authority_plane": "OSOS_EXTERNAL; no OSOS admission asserted",
+  "canonical_execution_host": {
+    "name": "SELFPI / OURSELFPIMAC",
+    "hostname": "ourselfpimac.local",
+    "ipv4": "10.0.0.108",
+    "board": "Raspberry Pi 5",
+    "os": "Debian 13 Trixie",
+    "arch": "aarch64",
+    "kernel": "6.18.65+rpt-rpi-2712",
+    "root": "microSD /dev/mmcblk0p2",
+    "free_gib": 93
+  },
+  "access": {
+    "ssh": "success",
+    "identity_profile": "selfpi-r3-api",
+    "account": "selfadmin",
+    "inspection": "read-only"
+  },
+  "metapiself": {
+    "systemd": "active",
+    "api": "127.0.0.1:49400",
+    "health": "DEGRADED",
+    "degraded_causes": [
+      "OSOS external authority unbound",
+      "substrate evidence incomplete"
+    ],
+    "model": "NONCANONICAL_FALLBACK_OBSERVED",
+    "executor_configured": true,
+    "canonical_osos_admission": false
+  },
+  "mt5": {
+    "terminal_binary_found": false,
+    "installer_found_in_original_home": false,
+    "wine_present": false,
+    "box64_present": false,
+    "qemu_present": false,
+    "process_present": false,
+    "service_present": false,
+    "status": "NOT_INSTALLED_OR_NOT_WITNESSED"
+  },
+  "dropbox_transmitter": {
+    "installer_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-METAQUOTES-SETUP.exe",
+    "installer_sha256": "a879492dd9d7b168d0538edd1c0dc5604ca43dc0951825b3501818e8b18f4c93",
+    "official_script_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-MT5-METAQUOTES-LINUX-INSTALLER.sh",
+    "script_sha256": "f9418ed388beba4aa9e28cc552da5e1627a6812734887c89f284d0b76c101698",
+    "box64_deb_path": "/Activeadults4 Team Folder/OURSELF/SELFPI-BOX64-DEBIAN-TRIXIE-ARM64-0.3.4.deb",
+    "box64_deb_sha256": "1ab649e3642e8bb1e3041b3fd29627f303ffc9375d71bfd5c05444c103ece1f1",
+    "roundtrip_to_pi": "verified hash-identical"
+  },
+  "installer_script_disposition": "Official script staged and reviewed, not run; unsafe for this architecture as-is because it mutates apt sources and installs WineHQ staging without Box64 setup.",
+  "next_gates": [
+    "interactive sudo authentication for root package installation",
+    "choose and pin x86_64 WoW64 Wine build compatible with Box64 on Pi5 Debian 13",
+    "install isolated Wine prefix and MT5",
+    "validate MT5 terminal start, broker server, restart persistence, no-order baseline"
+  ],
+  "claim_boundary": "Host and artifact transfer are witnessed. MT5 installation/runtime, broker connectivity, OSOS admission and trade execution are not witnessed; no order was placed."
+}
