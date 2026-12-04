@@ -69,8 +69,8 @@
     "execution_status": "not tested; Box64 not installed"
   },
   "current_blocker": "SELFPI sudo requires interactive authentication; no root changes made",
-  "provisioning_manifest_revision": 7,
-  "provisioning_manifest_sha256": "fecc1a71d9dc2c976452125ee8d5cbba49f785d0d49162818d048485ab6ded92",
+  "provisioning_manifest_revision": 8,
+  "provisioning_manifest_sha256": "d964b5baaa71fe345c4d8b50b9f66b776646e05dd16d3c4b034fe28acc4958fb",
   "box64_package_preflight": {
     "transaction": "simulated only",
     "new_packages": 5,
@@ -85,5 +85,19 @@
     ],
     "sudo_authentication_required": true,
     "installed": false
-  }
+  },
+  "kernel_compatibility": {
+    "current_page_size": 16384,
+    "wine_failure": "wineboot init segfault after map_image_into_view protection errors",
+    "kernel8_image": "/boot/firmware/kernel8.img",
+    "kernel8_sha256": "893b8a6de21c16d7e1031df0083a62b35804f5b9e7a0c44d60a5a8898fb1fecd",
+    "matching_modules": "/lib/modules/6.18.65+rpt-rpi-v8 exists",
+    "original_config_backup_sha256": "90a446821551a9df109ec1a77a79f6518fe974517d982d371c5e9efd6bbc98c3",
+    "dropbox_backup": "SELFPI-MT5-CONFIG-TXT-PRE-4K-20261204.txt",
+    "preflight": "PASS",
+    "switch_applied": false,
+    "rebooted": false,
+    "root_required": true
+  },
+  "wine_execution_status": "Box64 user-space runs; Wine --version works; wineboot segfaults under 16K page kernel; dedicated prefix only 36 KiB partial"
 }
